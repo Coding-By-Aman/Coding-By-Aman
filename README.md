@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **Coding-By-Aman/Coding-By-Aman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Hey+there,+I'm+Aman" alt="Typing SVG" />
+
+Backend developer @ Cuelinks | Ruby on Rails
+
+Building scalable affiliate marketing systems with PostgreSQL, Elasticsearch, and ClickHouse.
+
+Interested in database optimization, distributed systems, and exploring frontend projects built with React and modern web technologies.
