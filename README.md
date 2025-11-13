@@ -14,10 +14,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=Hey+there,+I'm+Aman" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&width=435&lines=❄️+Hey+there,+I'm+Aman+❄️" alt="Typing SVG" />
 
-Backend developer @ Cuelinks | Ruby on Rails
-
-Building scalable affiliate marketing systems with PostgreSQL, Elasticsearch, and ClickHouse.
+Backend developer @ Cuelinks | Ruby on Rails | PostgreSQL
 
 Interested in database optimization, distributed systems, and exploring frontend projects built with React and modern web technologies.
